@@ -1,4 +1,9 @@
 {
+  "Pharos-Mainnet-261218": {
+    "version": 19,
+    "epoch": 2225,
+    "commit": "ec0203044"
+  },
   "Pharos-Mainnet-260929": {
     "version": 16,
     "epoch": 1746,
