@@ -1,4 +1,9 @@
 {
+  "Pharos-Mainnet-270108": {
+    "version": 20,
+    "epoch": 2351,
+    "commit": "4a00ef34b"
+  },
   "Pharos-Mainnet-261218": {
     "version": 19,
     "epoch": 2225,
